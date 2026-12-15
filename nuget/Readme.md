@@ -1,7 +1,7 @@
 Country Borders API
 ============
 
-Country Borders identifies adjacent nations by two-letter ISO country code. It returns the list of bordering countries along with region, subregion, and landlocked status.
+Country Borders identifies adjacent nations by ISO country code (two- or three-letter) or English country name. It returns the list of bordering countries along with region, subregion, and landlocked status.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.CountryBorders.svg)](https://www.nuget.org/packages/APIVerve.API.CountryBorders)

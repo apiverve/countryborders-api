@@ -11,7 +11,7 @@ namespace APIVerve.API.CountryBorders
     public class CountryBordersQueryOptions
     {
         /// <summary>
-        /// The Country 2 Letter ISO code (e.g., CA)
+        /// The country: a two-letter ISO code (e.g., CA), a three-letter code (CAN), UK, or an English name (Canada)
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
