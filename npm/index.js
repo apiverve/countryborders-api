@@ -30,7 +30,7 @@ class countrybordersWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/countryborders';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"country":{"type":"string","required":true,"minLength":2,"maxLength":2}};
+        this.validationRules = {"country":{"type":"string","required":true,"minLength":2,"maxLength":60}};
     }
 
     /**
