@@ -1,6 +1,6 @@
 # [Country Borders API](https://apiverve.com/marketplace/countryborders?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Country Borders identifies adjacent nations by two-letter ISO country code. It returns the list of bordering countries along with region, subregion, and landlocked status.
+Country Borders identifies adjacent nations by ISO country code (two- or three-letter) or English country name. It returns the list of bordering countries along with region, subregion, and landlocked status.
 
 The Country Borders API provides a simple, reliable way to integrate country borders functionality into your applications. Built for developers who need production-ready country borders capabilities without the complexity of building from scratch.
 

@@ -2,9 +2,9 @@ openapi: 3.0.4
 info:
   title: Country Borders
   description: >-
-    Country Borders identifies adjacent nations by two-letter ISO country code.
-    It returns the list of bordering countries along with region, subregion, and
-    landlocked status.
+    Country Borders identifies adjacent nations by ISO country code (two- or
+    three-letter) or English country name. It returns the list of bordering
+    countries along with region, subregion, and landlocked status.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -31,7 +31,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The Country 2 Letter ISO code (e.g., CA)
+          description: >-
+            The country: a two-letter ISO code (e.g., CA), a three-letter code
+            (CAN), UK, or an English name (Canada)
           example: CA
       responses:
         '200':
