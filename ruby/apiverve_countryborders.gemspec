@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_countryborders"
-  spec.version       = "1.2.7"
+  spec.version       = "1.2.8"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Country Borders API - Ruby Client"
-  spec.description   = "Country Borders identifies adjacent nations by two-letter ISO country code. It returns the list of bordering countries along with region, subregion, and landlocked status."
+  spec.description   = "Country Borders identifies adjacent nations by ISO country code (two- or three-letter) or English country name. It returns the list of bordering countries along with region, subregion, and landlocked status."
   spec.homepage      = "https://apiverve.com/marketplace/countryborders?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
