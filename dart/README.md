@@ -1,6 +1,6 @@
 # Country Borders API - Dart/Flutter Client
 
-Country Borders identifies adjacent nations by two-letter ISO country code. It returns the list of bordering countries along with region, subregion, and landlocked status.
+Country Borders identifies adjacent nations by ISO country code (two- or three-letter) or English country name. It returns the list of bordering countries along with region, subregion, and landlocked status.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_countryborders.svg)](https://pub.dev/packages/apiverve_countryborders)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_countryborders: ^1.2.7
+  apiverve_countryborders: ^1.2.8
 ```
 
 Then run:

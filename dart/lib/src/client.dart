@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/countryborders?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The Country 2 Letter ISO code (e.g., CA) [minLength: 2, maxLength: 2]
+/// * [country] (required) - The country: a two-letter ISO code (e.g., CA), a three-letter code (CAN), UK, or an English name (Canada) [minLength: 2, maxLength: 60]
 class CountrybordersClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class CountrybordersClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 60),
   };
 
   CountrybordersClient(this.apiKey, {
