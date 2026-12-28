@@ -4,6 +4,6 @@ require_relative "apiverve_countryborders/client"
 
 module APIVerve
   module Countryborders
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
